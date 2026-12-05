@@ -43,3 +43,12 @@ This portfolio is continuously evolving as I complete coursework, practise analy
 **Tools:** Excel | Python | SQL | Jupyter Notebook | Data Visualisation Tools
 
 Thank you for visiting my portfolio!
+
+## Certificate Course Catalogue
+
+Explore the full course-by-course learning record, organised by course and module, with dedicated sections for practical labs, projects and final assessments.
+
+**[Open the IBM Data Analyst Course & Assessment Catalogue](COURSE_CATALOG.md)**
+
+The catalogue links to work currently available in this repository and identifies where additional evidence or exact assessment links should be added. It also records the completed capstone result of **92%**.
+
