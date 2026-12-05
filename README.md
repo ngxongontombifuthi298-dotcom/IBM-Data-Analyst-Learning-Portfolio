@@ -1,54 +1,59 @@
+# IBM Data Analyst Professional Certificate — Learning Portfolio
 
-# IBM Data Analyst Learning Portfolio
+<p align="center">
+  <img src="https://img.shields.io/badge/IBM-Data%20Analyst%20Professional%20Certificate-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Data Analyst Professional Certificate">
+  <img src="https://img.shields.io/badge/Portfolio-Completed-198754?style=for-the-badge" alt="Completed portfolio">
+</p>
 
-## About This Portfolio
+## Welcome
 
-Welcome to my IBM Data Analyst Professional Certificate learning portfolio. This repository documents my ongoing journey towards developing practical data analytics skills through hands-on coursework, exercises and projects.
+This repository is my course-by-course learning portfolio for the IBM Data Analyst Professional Certificate. **Every course has its own dedicated folder and individual README**, bringing together its overview, learning modules, practical labs, projects and final assessment evidence.
 
-As I progress through the certificate, I am building experience in data collection, data cleaning, exploratory data analysis, SQL, Python, Excel, data visualisation and business intelligence.
+## Certificate overview
 
-My goal is to develop the technical, analytical and problem-solving skills required to transform raw data into meaningful insights that support evidence-based decision-making.
+| Detail | Information |
+|---|---|
+| Programme | IBM Data Analyst Professional Certificate |
+| Issuing organisation | IBM |
+| Learning platform | Coursera |
+| Overall status | Completed |
+| Capstone result | **92%** |
 
-## Skills I'm Developing
+## Explore the courses
 
-- **Excel:** Data cleaning, spreadsheet analysis, formulas, pivot tables and reporting.
-- **Python:** Data manipulation, exploratory data analysis and automation.
-- **SQL:** Database querying, data extraction, filtering and aggregation.
-- **Data Visualisation:** Charts, dashboards and communicating analytical findings.
-- **Data Analytics:** Data preparation, analysis, interpretation and problem-solving.
+| No. | Course | Status |
+|---:|---|---|
+| 01 | [Introduction to Data Analytics](01_Introduction_to_Data_Analytics/README.md) | Completed |
+| 02 | [Excel Basics for Data Analysis](02_Excel_Basics_for_Data_Analysis/README.md) | Completed |
+| 03 | [Data Visualization and Dashboards with Excel and Cognos](03_Data_Visualization_and_Dashboards_with_Excel_and_Cognos/README.md) | Completed |
+| 04 | [Python for Data Science, AI & Development](04_Python_for_Data_Science_AI_and_Development/README.md) | Completed |
+| 05 | [Python Project for Data Science](05_Python_Project_for_Data_Science/README.md) | Completed |
+| 06 | [Databases and SQL for Data Science with Python](06_Databases_and_SQL_for_Data_Science_with_Python/README.md) | Completed |
+| 07 | [Data Analysis with Python](07_Data_Analysis_with_Python/README.md) | Completed |
+| 08 | [Data Visualization with Python](08_Data_Visualization_with_Python/README.md) | Completed |
+| 09 | [IBM Data Analyst Capstone Project](09_IBM_Data_Analyst_Capstone_Project/README.md) | Completed |
+| 10 | [Generative AI: Enhance Your Data Analytics Career](10_Generative_AI_Enhance_Your_Data_Analytics_Career/README.md) | Completed |
+| 11 | [Data Analyst Career Guide and Interview Preparation](11_Data_Analyst_Career_Guide_and_Interview_Preparation/README.md) | Completed |
 
-## Portfolio Structure
+## What each course folder contains
 
-### Excel Projects
-Practical exercises and projects involving spreadsheet-based data cleaning, analysis, calculations, reporting and visualisation.
+- Course overview and learning objectives
+- Module-by-module learning outline
+- Practical labs and exercises
+- Projects and applied work
+- Final assessment or graded assignment links
+- Skills developed and space for a learning reflection
 
-### Python Projects
-Projects involving Python, Pandas, NumPy, data wrangling, exploratory data analysis and analytical programming.
+## Core skills demonstrated
 
-### SQL Projects
-Database analysis and querying exercises demonstrating SQL techniques used to retrieve, manipulate and analyse data.
+**Excel** · **Python** · **SQL** · **Data Cleaning** · **Exploratory Data Analysis** · **Data Visualisation** · **Dashboards** · **Business Intelligence** · **Data Storytelling**
 
-### Data Visualisation
-Charts, dashboards and visual storytelling exercises focused on presenting data clearly and communicating insights.
+## Repository organisation
 
-### Capstone
-An end-to-end data analytics project demonstrating the application of skills developed throughout the IBM Data Analyst Professional Certificate, subject to course-sharing permissions.
+Each numbered course folder is a standalone learning record. The README inside each folder acts as its course landing page and provides links to the relevant practical evidence.
 
-## Learning Journey
+> **Evidence note:** The folders distinguish files already available in this repository from course activities that may still need to be added. Module outlines are descriptive; exact official assessment wording should be verified against Coursera. Only materials permitted for public sharing should be uploaded.
 
-This portfolio is continuously evolving as I complete coursework, practise analytical techniques, explore datasets and develop independent projects.
+---
 
-**Certificate:** IBM Data Analyst Professional Certificate (In Progress)
-
-**Tools:** Excel | Python | SQL | Jupyter Notebook | Data Visualisation Tools
-
-Thank you for visiting my portfolio!
-
-## Certificate Course Catalogue
-
-Explore the full course-by-course learning record, organised by course and module, with dedicated sections for practical labs, projects and final assessments.
-
-**[Open the IBM Data Analyst Course & Assessment Catalogue](COURSE_CATALOG.md)**
-
-The catalogue links to work currently available in this repository and identifies where additional evidence or exact assessment links should be added. It also records the completed capstone result of **92%**.
-
+*Thank you for exploring my IBM Data Analyst learning portfolio.*
