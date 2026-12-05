@@ -1,54 +1,24 @@
-# Data Analysis with Python
+# 07 | Data Analysis with Python
 
-<p align="center">
-  <img src="https://img.shields.io/badge/IBM-Data%20Analyst%20Professional%20Certificate-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Data Analyst Professional Certificate">
-  <img src="https://img.shields.io/badge/Status-Completed-198754?style=for-the-badge" alt="Completed">
-</p>
+<badge>Completed course</badge> <badge>Project notebook</badge>
 
-## Course overview
+## What I learned
+I worked through a practical analytical workflow in Python, developing my understanding of data preparation, exploratory analysis, model development and evaluation.
 
-A practical analytical workflow covering data import, cleaning, exploratory analysis, model development and evaluation.
+## Practical evidence
+- [House Sales in King County, USA — Final Project](House_Sales_in_King_Count_USA%20(1).ipynb)
+- [Python Basics using Pandas](Python%20Basics%20using%20Pandas.ipynb)
 
-| Course information | Details |
-|---|---|
-| Programme | IBM Data Analyst Professional Certificate |
-| Course number | 07 of 11 |
-| Completion status | Completed |
-| Learning platform | Coursera |
+## Skills I demonstrated
+- Working with tabular data in Python.
+- Using Pandas to inspect and manipulate datasets.
+- Exploring a real-estate dataset through a structured project.
+- Applying an analytical workflow that progresses towards model development.
 
-Course completion is recorded in the learner's certificate progress.
+## Tools
+**Python** · **Jupyter Notebook** · **Pandas**
 
-## Learning modules
+## My takeaway
+I learned to approach analysis as a sequence of connected steps: understand the dataset, prepare it, explore what it reveals and use evidence to support conclusions. The House Sales notebook is the main project evidence in this folder.
 
-1. **Importing and preparing data**
-2. **Data wrangling and exploratory data analysis**
-3. **Model development**
-4. **Model evaluation**
-
-## Practical labs and exercises
-
-- _No files have been added to this section yet._
-
-## Projects and applied work
-
-- _No files have been added to this section yet._
-
-## Final assessment and graded work
-
-- [House Sales in King County — Final Project notebook](../Python-Projects/House_Sales_in_King_Count_USA%20(1).ipynb)
-
-## Skills developed
-
-A practical analytical workflow covering data import, cleaning, exploratory analysis, model development and evaluation.
-
-## Learning reflection
-
-Use this section to record the most important concepts learned, practical challenges solved, tools used and how the course contributes to an end-to-end data analytics workflow.
-
-## Evidence and file notes
-
-The links above point to work currently present in the repository. The official module and assessment labels should be checked against the Coursera course page before adding further graded work. Only publish course materials that you are permitted to share.
-
----
-
-[← Return to the main portfolio](../README.md)
+[← Back to the main portfolio](../README.md)

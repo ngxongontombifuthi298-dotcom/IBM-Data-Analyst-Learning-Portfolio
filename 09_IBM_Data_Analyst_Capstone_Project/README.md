@@ -1,66 +1,41 @@
-# IBM Data Analyst Capstone Project
+# 09 | IBM Data Analyst Capstone Project
 
-<p align="center">
-  <img src="https://img.shields.io/badge/IBM-Data%20Analyst%20Professional%20Certificate-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Data Analyst Professional Certificate">
-  <img src="https://img.shields.io/badge/Status-Completed-198754?style=for-the-badge" alt="Completed">
-</p>
+<badge color="success">Completed</badge> <badge>92% final result</badge>
 
-## Course overview
+## The project
+The capstone brought together the skills developed throughout the IBM Data Analyst Professional Certificate. I completed an end-to-end workflow involving data collection, preparation, exploration, analysis, visualisation and reporting.
 
-An end-to-end data analytics project combining data collection, data wrangling, exploratory analysis, visualisation and presentation.
+**My final capstone result: 92%.**
 
-| Course information | Details |
-|---|---|
-| Programme | IBM Data Analyst Professional Certificate |
-| Course number | 09 of 11 |
-| Completion status | Completed |
-| Learning platform | Coursera |
+## Practical evidence
+- [Collecting data using web scraping](Collecting%20Data%20using%20WebScraping.ipynb.ipynb)
+- [Collecting job data using APIs](Collecting%20Job%20Data%20using%20APIs.ipynb.ipynb)
+- [Data Wrangling](Data%20Wrangling.ipynb.ipynb)
+- [Exploring the Dataset](Exploring%20DataSet.ipynb.ipynb)
+- [Exploratory Data Analysis](Exploratory%20Data%20Analysis.ipynb.ipynb)
+- [Finding Correlation](Finding%20Correlation.ipynb.ipynb)
+- [Finding Data Distribution](Finding%20How%20The%20Data%20is%20Distributed.ipynb.ipynb)
+- [Finding Outliers](Finding%20Outliers.ipynb.ipynb)
+- [Data Visualisation](Data%20Visualization.ipynb.ipynb)
+- [Review of Accessing APIs](Review%20Of%20Accessing%20APIs.ipynb.ipynb)
+- [Web Scraping Review](Web%20Scraping%20Review.ipynb.ipynb)
+- [Stack Overflow Survey Dashboard report](StackOverflow%20Survey%20(Dashboards).pdf)
 
-**Final capstone result: 92%** (completed).
+## Final deliverables
+- [IBM Data Analyst Capstone Project report](IBM%20Data%20Analyst%20Capstone%20Project.pdf)
+- [Capstone Presentation Report](Data%20Analyst%20Capstone%20Presentation%20Report.pdf)
 
-## Learning modules
+## Skills I demonstrated
+- Collecting data through APIs and web scraping.
+- Preparing and wrangling datasets for analysis.
+- Performing exploratory analysis and investigating distributions, correlations and outliers.
+- Creating visualisations and presenting findings in reports and dashboards.
+- Bringing multiple stages of the analytics process together in one project.
 
-1. **Data collection using APIs and web scraping**
-2. **Data wrangling**
-3. **Exploratory data analysis**
-4. **Data visualisation**
-5. **Final capstone presentation and submission**
+## Tools
+**Python** · **Jupyter Notebook** · APIs · web scraping · data visualisation and dashboard reporting
 
-## Practical labs and exercises
+## My reflection
+This was an important milestone because I had to bring separate skills together into one coherent piece of work. Completing the project with 92% gave me confidence in my ability to work through an analytical task, document the process and communicate the results.
 
-- [Collecting Data Using Web Scraping](../Capstone/Collecting%20Data%20using%20WebScraping.ipynb.ipynb)
-- [Collecting Job Data Using APIs](../Capstone/Collecting%20Job%20Data%20using%20APIs.ipynb.ipynb)
-- [Data Wrangling](../Capstone/Data%20Wrangling.ipynb.ipynb)
-- [Exploring the Dataset](../Capstone/Exploring%20DataSet.ipynb.ipynb)
-- [Exploratory Data Analysis](../Capstone/Exploratory%20Data%20Analysis.ipynb.ipynb)
-- [Finding Correlation](../Capstone/Finding%20Correlation.ipynb.ipynb)
-- [Finding How the Data Is Distributed](../Capstone/Finding%20How%20The%20Data%20is%20Distributed.ipynb.ipynb)
-- [Finding Outliers](../Capstone/Finding%20Outliers.ipynb.ipynb)
-- [Data Visualisation](../Capstone/Data%20Visualization.ipynb.ipynb)
-- [Review of Accessing APIs](../Capstone/Review%20Of%20Accessing%20APIs.ipynb.ipynb)
-- [Web Scraping Review](../Capstone/Web%20Scraping%20Review.ipynb.ipynb)
-
-## Projects and applied work
-
-- [Stack Overflow Survey Dashboard report](../Capstone/StackOverflow%20Survey%20(Dashboards).pdf)
-
-## Final assessment and graded work
-
-- [IBM Data Analyst Capstone Project report](../Capstone/IBM%20Data%20Analyst%20Capstone%20Project.pdf)
-- [Capstone Presentation Report](../Capstone/Data%20Analyst%20Capstone%20Presentation%20Report.pdf)
-
-## Skills developed
-
-An end-to-end data analytics project combining data collection, data wrangling, exploratory analysis, visualisation and presentation.
-
-## Learning reflection
-
-Use this section to record the most important concepts learned, practical challenges solved, tools used and how the course contributes to an end-to-end data analytics workflow.
-
-## Evidence and file notes
-
-The links above point to work currently present in the repository. The official module and assessment labels should be checked against the Coursera course page before adding further graded work. Only publish course materials that you are permitted to share.
-
----
-
-[← Return to the main portfolio](../README.md)
+[← Back to the main portfolio](../README.md)

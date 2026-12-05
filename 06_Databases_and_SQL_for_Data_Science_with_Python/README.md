@@ -1,54 +1,22 @@
-# Databases and SQL for Data Science with Python
+# 06 | Databases and SQL for Data Science with Python
 
-<p align="center">
-  <img src="https://img.shields.io/badge/IBM-Data%20Analyst%20Professional%20Certificate-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Data Analyst Professional Certificate">
-  <img src="https://img.shields.io/badge/Status-Completed-198754?style=for-the-badge" alt="Completed">
-</p>
+<badge>Completed course</badge> <badge>Assignment evidence</badge>
 
-## Course overview
+## What I learned
+I developed an understanding of relational databases and how SQL can be used to work with structured information. The course connected database concepts with practical data-science workflows.
 
-Relational database concepts and SQL techniques for retrieving, filtering, joining and analysing data.
+## Practical evidence
+- [Chicago Datasets — Peer-Reviewed Assignment](Chicago_Datasets_PeerAssign-v5.ipynb)
 
-| Course information | Details |
-|---|---|
-| Programme | IBM Data Analyst Professional Certificate |
-| Course number | 06 of 11 |
-| Completion status | Completed |
-| Learning platform | Coursera |
+## Skills I demonstrated
+- Working through a database-focused, peer-reviewed data assignment.
+- Applying SQL and relational-data concepts in a data-science context.
+- Interpreting structured datasets and documenting practical work in a notebook.
 
-Course completion is recorded in the learner's certificate progress.
+## Tools
+**SQL** · **Jupyter Notebook** · relational database concepts
 
-## Learning modules
+## My takeaway
+This course reinforced the importance of being able to retrieve and work with structured data — a key part of the wider analytics workflow. The notebook in this folder is the practical evidence currently published for this course.
 
-1. **Relational databases and SQL fundamentals**
-2. **Querying and filtering data**
-3. **Aggregations and joins**
-4. **Using SQL with Python**
-
-## Practical labs and exercises
-
-- _No files have been added to this section yet._
-
-## Projects and applied work
-
-- _No files have been added to this section yet._
-
-## Final assessment and graded work
-
-- [Chicago Datasets — Peer-Reviewed Assignment](../SQL-Projects/Chicago_Datasets_PeerAssign-v5.ipynb)
-
-## Skills developed
-
-Relational database concepts and SQL techniques for retrieving, filtering, joining and analysing data.
-
-## Learning reflection
-
-Use this section to record the most important concepts learned, practical challenges solved, tools used and how the course contributes to an end-to-end data analytics workflow.
-
-## Evidence and file notes
-
-The links above point to work currently present in the repository. The official module and assessment labels should be checked against the Coursera course page before adding further graded work. Only publish course materials that you are permitted to share.
-
----
-
-[← Return to the main portfolio](../README.md)
+[← Back to the main portfolio](../README.md)

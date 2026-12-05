@@ -1,58 +1,24 @@
-# Excel Basics for Data Analysis
+# 02 | Excel Basics for Data Analysis
 
-<p align="center">
-  <img src="https://img.shields.io/badge/IBM-Data%20Analyst%20Professional%20Certificate-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Data Analyst Professional Certificate">
-  <img src="https://img.shields.io/badge/Status-Completed-198754?style=for-the-badge" alt="Completed">
-</p>
+<badge>Completed course</badge> <badge>Practical workbook evidence</badge>
 
-## Course overview
+## What I learned
+I developed a stronger foundation in using spreadsheets to organise, prepare and analyse data. I practised working with structured datasets and turning spreadsheet information into useful summaries.
 
-Spreadsheet fundamentals for organising, preparing, analysing and presenting data with Microsoft Excel.
+## Practical evidence
+- [Montgomery Fleet Inventory — Part 1 source data](Montgomery_Fleet_Equipment_Inventory_FA_PART_1_START.csv) · [Completed workbook](Montgomery_Fleet_Equipment_Inventory_FA_PART_1_END.xlsx)
+- [Montgomery Fleet Inventory — Part 2 starter](Montgomery_Fleet_Equipment_Inventory_FA_PART_2_START.xlsx) · [Completed workbook](Montgomery_Fleet_Equipment_Inventory_FA_PART_2_END.xlsx)
+- [Car Sales by Model — starter workbook](CarSalesByModelStart%20(1).xlsx) · [Completed workbook](CarSalesByModelEnd....xlsx)
 
-| Course information | Details |
-|---|---|
-| Programme | IBM Data Analyst Professional Certificate |
-| Course number | 02 of 11 |
-| Completion status | Completed |
-| Learning platform | Coursera |
+## Skills I demonstrated
+- Working with spreadsheet datasets and organising information.
+- Applying Excel-based data preparation and analysis techniques.
+- Using workbook structures to support clearer summaries and interpretation.
 
-Course completion is recorded in the learner's certificate progress.
+## Tools
+**Microsoft Excel** · spreadsheets · structured datasets
 
-## Learning modules
+## My takeaway
+Excel taught me that good analysis starts with well-organised data. I’m more confident navigating workbooks, checking information and using spreadsheets as a practical tool for answering business questions.
 
-1. **Spreadsheet fundamentals and data organisation**
-2. **Formulas and functions**
-3. **Sorting, filtering and tables**
-4. **Pivot tables and practical analysis**
-
-## Practical labs and exercises
-
-- [Montgomery Fleet Inventory — source dataset](../Excel-Projects/Montgomery_Fleet_Equipment_Inventory_FA_PART_1_START.csv)
-- [Montgomery Fleet Inventory — Part 2 (starter workbook)](../Excel-Projects/Montgomery_Fleet_Equipment_Inventory_FA_PART_2_START.xlsx)
-- [Car Sales by Model — starter workbook](../Excel-Projects/CarSalesByModelStart%20(1).xlsx)
-
-## Projects and applied work
-
-- [Montgomery Fleet Inventory — Part 1 (completed workbook)](../Excel-Projects/Montgomery_Fleet_Equipment_Inventory_FA_PART_1_END.xlsx)
-- [Montgomery Fleet Inventory — Part 2 (completed workbook)](../Excel-Projects/Montgomery_Fleet_Equipment_Inventory_FA_PART_2_END.xlsx)
-- [Car Sales by Model — completed workbook](../Excel-Projects/CarSalesByModelEnd....xlsx)
-
-## Final assessment and graded work
-
-- _No files have been added to this section yet._
-
-## Skills developed
-
-Spreadsheet fundamentals for organising, preparing, analysing and presenting data with Microsoft Excel.
-
-## Learning reflection
-
-Use this section to record the most important concepts learned, practical challenges solved, tools used and how the course contributes to an end-to-end data analytics workflow.
-
-## Evidence and file notes
-
-The links above point to work currently present in the repository. The official module and assessment labels should be checked against the Coursera course page before adding further graded work. Only publish course materials that you are permitted to share.
-
----
-
-[← Return to the main portfolio](../README.md)
+[← Back to the main portfolio](../README.md)

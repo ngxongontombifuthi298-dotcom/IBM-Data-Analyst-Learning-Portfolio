@@ -1,70 +1,30 @@
-# Python for Data Science, AI & Development
+# 04 | Python for Data Science, AI & Development
 
-<p align="center">
-  <img src="https://img.shields.io/badge/IBM-Data%20Analyst%20Professional%20Certificate-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Data Analyst Professional Certificate">
-  <img src="https://img.shields.io/badge/Status-Completed-198754?style=for-the-badge" alt="Completed">
-</p>
+<badge>Completed course</badge> <badge>Notebook evidence</badge>
 
-## Course overview
+## What I learned
+I built my Python foundations step by step: working with data types and strings, using collections, writing conditions and loops, creating functions and classes, handling files, and getting started with NumPy and APIs.
 
-Python programming foundations for data science, including core data types, data structures, control flow, functions, files, libraries and APIs.
+## Practical evidence
+The notebooks below document my exercises and practice:
+- [Types](PY0101EN-1-1-Types.ipynb) · [Strings](PY0101EN-1-2-Strings.ipynb)
+- [Tuples](PY0101EN-2-1-Tuples.ipynb) · [Lists](PY0101EN-2-2-Lists.ipynb) · [Dictionaries](PY0101EN-2-3-Dictionaries.ipynb) · [Sets](PY0101EN-2-4-Sets.ipynb)
+- [Conditions](PY0101EN-3-1-Conditions.ipynb) · [Loops](PY0101EN-3-2-Loops.ipynb) · [Functions](PY0101EN-3-3-Functions.ipynb) · [Classes](PY0101EN-3-4-Classes.ipynb)
+- [Reading files](PY0101EN-4-1-ReadFile.ipynb) · [Writing files](PY0101EN-4-2-WriteFile.ipynb)
+- [NumPy 1D](PY0101EN-5-1-Numpy1D.ipynb) · [NumPy 2D](PY0101EN-5-2-Numpy2D.ipynb)
+- [Introduction to APIs](PY0101EN-5%201_Intro_API.ipynb) · [API exercise](PY0101EN-5.2_API_2.ipynb)
+- [Python practice project](practice_project.ipynb)
 
-| Course information | Details |
-|---|---|
-| Programme | IBM Data Analyst Professional Certificate |
-| Course number | 04 of 11 |
-| Completion status | Completed |
-| Learning platform | Coursera |
+## Skills I demonstrated
+- Writing and running Python code in notebooks.
+- Applying programming logic, functions and data structures.
+- Reading and writing files, and working with numerical arrays.
+- Practising API-related workflows.
 
-Course completion is recorded in the learner's certificate progress.
+## Tools
+**Python** · **Jupyter Notebook** · **NumPy**
 
-## Learning modules
+## My takeaway
+This course helped me move from simply reading code to writing it, testing it and breaking problems into smaller steps. It gave me a foundation I could build on in later analysis projects.
 
-1. **Python basics: types and strings**
-2. **Data structures: tuples, lists, dictionaries and sets**
-3. **Conditions, loops, functions and classes**
-4. **Working with files**
-5. **NumPy and APIs**
-
-## Practical labs and exercises
-
-- [Python Types](../Python-Projects/PY0101EN-1-1-Types.ipynb)
-- [Python Strings](../Python-Projects/PY0101EN-1-2-Strings.ipynb)
-- [Tuples](../Python-Projects/PY0101EN-2-1-Tuples.ipynb)
-- [Lists](../Python-Projects/PY0101EN-2-2-Lists.ipynb)
-- [Dictionaries](../Python-Projects/PY0101EN-2-3-Dictionaries.ipynb)
-- [Sets](../Python-Projects/PY0101EN-2-4-Sets.ipynb)
-- [Conditions](../Python-Projects/PY0101EN-3-1-Conditions.ipynb)
-- [Loops](../Python-Projects/PY0101EN-3-2-Loops.ipynb)
-- [Functions](../Python-Projects/PY0101EN-3-3-Functions.ipynb)
-- [Classes](../Python-Projects/PY0101EN-3-4-Classes.ipynb)
-- [Reading files](../Python-Projects/PY0101EN-4-1-ReadFile.ipynb)
-- [Writing files](../Python-Projects/PY0101EN-4-2-WriteFile.ipynb)
-- [NumPy 1D](../Python-Projects/PY0101EN-5-1-Numpy1D.ipynb)
-- [NumPy 2D](../Python-Projects/PY0101EN-5-2-Numpy2D.ipynb)
-- [Introduction to APIs](../Python-Projects/PY0101EN-5%201_Intro_API.ipynb)
-- [API exercise](../Python-Projects/PY0101EN-5.2_API_2.ipynb)
-
-## Projects and applied work
-
-- [Python practice project](../Python-Projects/practice_project.ipynb)
-
-## Final assessment and graded work
-
-- _No files have been added to this section yet._
-
-## Skills developed
-
-Python programming foundations for data science, including core data types, data structures, control flow, functions, files, libraries and APIs.
-
-## Learning reflection
-
-Use this section to record the most important concepts learned, practical challenges solved, tools used and how the course contributes to an end-to-end data analytics workflow.
-
-## Evidence and file notes
-
-The links above point to work currently present in the repository. The official module and assessment labels should be checked against the Coursera course page before adding further graded work. Only publish course materials that you are permitted to share.
-
----
-
-[← Return to the main portfolio](../README.md)
+[← Back to the main portfolio](../README.md)

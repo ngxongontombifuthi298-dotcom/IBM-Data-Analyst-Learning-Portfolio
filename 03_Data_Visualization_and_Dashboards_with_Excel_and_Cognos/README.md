@@ -1,56 +1,26 @@
-# Data Visualization and Dashboards with Excel and Cognos
+# 03 | Data Visualization and Dashboards with Excel and Cognos
 
-<p align="center">
-  <img src="https://img.shields.io/badge/IBM-Data%20Analyst%20Professional%20Certificate-052FAD?style=for-the-badge&logo=ibm&logoColor=white" alt="IBM Data Analyst Professional Certificate">
-  <img src="https://img.shields.io/badge/Status-Completed-198754?style=for-the-badge" alt="Completed">
-</p>
+<badge>Completed course</badge> <badge>Dashboard evidence</badge>
 
-## Course overview
+## What I learned
+I learned how to communicate information visually, choose charts that support a message and bring key metrics together in dashboards. The focus was not just making charts, but making information easier to interpret.
 
-Using Excel and IBM Cognos Analytics to create charts, dashboards and clear business intelligence reports.
+## Practical evidence
+- [Car Sales — Lab 1 workbook](Car_Sales_Kaggle_DV0130EN_Lab1_END.xlsx)
+- [Car Sales — Lab 2 workbook](Car_Sales_Kaggle_DV0130EN_Lab2_END.xlsx)
+- [Cognos Basic Dashboard](Cognos_Basic_Dashboard.pdf)
+- [Cognos Advanced Dashboard](Cognos_Advanced_Dashboard.pdf)
+- [Cognos Final Assignment](Cognos_Final%20Assignment.pdf)
 
-| Course information | Details |
-|---|---|
-| Programme | IBM Data Analyst Professional Certificate |
-| Course number | 03 of 11 |
-| Completion status | Completed |
-| Learning platform | Coursera |
+## Skills I demonstrated
+- Creating and presenting data visualisations.
+- Building dashboard views around business information.
+- Communicating patterns and metrics in a more accessible format.
 
-Course completion is recorded in the learner's certificate progress.
+## Tools
+**Microsoft Excel** · **IBM Cognos Analytics**
 
-## Learning modules
+## My takeaway
+A good dashboard should help someone understand what is happening without having to dig through every row of data. This course strengthened my ability to think about the audience as well as the analysis.
 
-1. **Data visualisation principles**
-2. **Charts and visual storytelling**
-3. **Building dashboards with Excel and Cognos**
-4. **Communicating insights**
-
-## Practical labs and exercises
-
-- [Car Sales Dashboard — Lab 1 workbook](../Data-Visualization/Car_Sales_Kaggle_DV0130EN_Lab1_END.xlsx)
-- [Car Sales Dashboard — Lab 2 workbook](../Data-Visualization/Car_Sales_Kaggle_DV0130EN_Lab2_END.xlsx)
-
-## Projects and applied work
-
-- [Cognos Basic Dashboard](../Data-Visualization/Cognos_Basic_Dashboard.pdf)
-- [Cognos Advanced Dashboard](../Data-Visualization/Cognos_Advanced_Dashboard.pdf)
-
-## Final assessment and graded work
-
-- [Cognos Final Assignment](../Data-Visualization/Cognos_Final%20Assignment.pdf)
-
-## Skills developed
-
-Using Excel and IBM Cognos Analytics to create charts, dashboards and clear business intelligence reports.
-
-## Learning reflection
-
-Use this section to record the most important concepts learned, practical challenges solved, tools used and how the course contributes to an end-to-end data analytics workflow.
-
-## Evidence and file notes
-
-The links above point to work currently present in the repository. The official module and assessment labels should be checked against the Coursera course page before adding further graded work. Only publish course materials that you are permitted to share.
-
----
-
-[← Return to the main portfolio](../README.md)
+[← Back to the main portfolio](../README.md)
